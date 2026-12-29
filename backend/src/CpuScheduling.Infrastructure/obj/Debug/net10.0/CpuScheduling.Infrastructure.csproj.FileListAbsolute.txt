@@ -1,0 +1,17 @@
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\bin\Debug\net10.0\CpuScheduling.Infrastructure.deps.json
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\bin\Debug\net10.0\CpuScheduling.Infrastructure.dll
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\bin\Debug\net10.0\CpuScheduling.Infrastructure.pdb
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\bin\Debug\net10.0\CpuScheduling.Application.dll
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\bin\Debug\net10.0\CpuScheduling.Core.dll
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\bin\Debug\net10.0\CpuScheduling.Core.pdb
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\bin\Debug\net10.0\CpuScheduling.Application.pdb
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\CpuScheduling.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\CpuScheduling.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\CpuScheduling.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\CpuScheduling.Infrastructure.AssemblyInfo.cs
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\CpuScheduling.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\CpuSched.6A980668.Up2Date
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\CpuScheduling.Infrastructure.dll
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\refint\CpuScheduling.Infrastructure.dll
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\CpuScheduling.Infrastructure.pdb
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Infrastructure\obj\Debug\net10.0\ref\CpuScheduling.Infrastructure.dll

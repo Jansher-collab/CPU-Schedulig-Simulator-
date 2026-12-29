@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CpuScheduling.Api/CpuScheduling.Api.csproj" />
+    <Project Path="src/CpuScheduling.Application/CpuScheduling.Application.csproj" />
+    <Project Path="src/CpuScheduling.Core/CpuScheduling.Core.csproj" />
+    <Project Path="src/CpuScheduling.Infrastructure/CpuScheduling.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CpuScheduling.IntegrationTests/CpuScheduling.IntegrationTests.csproj" />
+    <Project Path="tests/CpuScheduling.UnitTests/CpuScheduling.UnitTests.csproj" />
+  </Folder>
+</Solution>

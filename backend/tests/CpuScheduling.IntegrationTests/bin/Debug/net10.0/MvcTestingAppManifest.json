@@ -1,0 +1,6 @@
+{
+  "CpuScheduling.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\H-P\\Desktop\\CPU-Scheduling-Simulator\\backend\\src\\CpuScheduling.Api",
+  "CpuScheduling.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\H-P\\Desktop\\CPU-Scheduling-Simulator\\backend\\src\\CpuScheduling.Application",
+  "CpuScheduling.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\H-P\\Desktop\\CPU-Scheduling-Simulator\\backend\\src\\CpuScheduling.Core",
+  "CpuScheduling.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\H-P\\Desktop\\CPU-Scheduling-Simulator\\backend\\src\\CpuScheduling.Infrastructure"
+}

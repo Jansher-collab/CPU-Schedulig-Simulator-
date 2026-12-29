@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "FqD19Xb8bVk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\H-P\\Desktop\\CPU-Scheduling-Simulator\\backend\\src\\CpuScheduling.Application\\CpuScheduling.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\H-P\\.nuget\\packages\\fluentvalidation\\12.2.0\\fluentvalidation.12.2.0.nupkg.sha512",
+    "C:\\Users\\H-P\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.2.0\\fluentvalidation.dependencyinjectionextensions.12.2.0.nupkg.sha512",
+    "C:\\Users\\H-P\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\2.1.0\\microsoft.extensions.dependencyinjection.abstractions.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

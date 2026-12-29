@@ -1,0 +1,15 @@
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\bin\Debug\net10.0\CpuScheduling.Application.deps.json
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\bin\Debug\net10.0\CpuScheduling.Application.dll
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\bin\Debug\net10.0\CpuScheduling.Application.pdb
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\bin\Debug\net10.0\CpuScheduling.Core.dll
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\bin\Debug\net10.0\CpuScheduling.Core.pdb
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\CpuScheduling.Application.csproj.AssemblyReference.cache
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\CpuScheduling.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\CpuScheduling.Application.AssemblyInfoInputs.cache
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\CpuScheduling.Application.AssemblyInfo.cs
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\CpuScheduling.Application.csproj.CoreCompileInputs.cache
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\CpuSched.AECB32A5.Up2Date
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\CpuScheduling.Application.dll
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\refint\CpuScheduling.Application.dll
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\CpuScheduling.Application.pdb
+C:\Users\H-P\Desktop\CPU-Scheduling-Simulator\backend\src\CpuScheduling.Application\obj\Debug\net10.0\ref\CpuScheduling.Application.dll
